@@ -3,7 +3,7 @@
   "displayName": "Kria Programming Language",
   "description": "Professional IDE features for Kria: syntax highlighting, diagnostics, formatting, autocomplete, and more",
   "version": "1.5.0",
-  "publisher": "Piotriox",
+  "publisher": "Kria Labs",
   "icon": "kria.png",
   "repository": {
     "type": "git",
